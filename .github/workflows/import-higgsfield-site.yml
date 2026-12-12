@@ -20,13 +20,12 @@ jobs:
           curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MZfhiVxheWHIq6xJ52OFhNQAGD/492ef8b7-c15c-4a1d-b83f-cafee3089439.zip' -o /tmp/la-risata-site.zip
           mkdir -p /tmp/la-risata-site
           unzip -q /tmp/la-risata-site.zip -d /tmp/la-risata-site
-          find /tmp/la-risata-site -maxdepth 2 -mindepth 1 -type d -print
       - name: Copy website files
         run: |
           set -euxo pipefail
           find /tmp/la-risata-site -name .git -type d -prune -exec rm -rf {} +
           cp -a /tmp/la-risata-site/. .
-          rm -f .github/workflows/import-higgsfield-site.yml
+          rm -f .github/workflows/ci.yml
           git add -A
           git status --short
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import current La Risata Comic Universe website'
