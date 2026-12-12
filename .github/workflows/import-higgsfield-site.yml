@@ -17,7 +17,7 @@ jobs:
       - name: Download current website archive
         run: |
           set -euxo pipefail
-          curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MZfhiVxheWHIq6xJ52OFhNQAGD/492ef8b7-c15c-4a1d-b83f-cafee3089439.zip' -o /tmp/la-risata-site.zip
+          curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MZfhiVxheWHIq6xJ52OFhNQAGD/67552131-3c34-45b0-b65d-bb7f09809b58.zip' -o /tmp/la-risata-site.zip
           mkdir -p /tmp/la-risata-site
           unzip -q /tmp/la-risata-site.zip -d /tmp/la-risata-site
       - name: Copy website files
