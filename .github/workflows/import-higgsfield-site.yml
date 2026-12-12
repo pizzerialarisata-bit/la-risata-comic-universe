@@ -1,0 +1,29 @@
+name: Import Higgsfield website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Download current website archive
+        run: |
+          curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MZfhiVxheWHIq6xJ52OFhNQAGD/492ef8b7-c15c-4a1d-b83f-cafee3089439.zip' -o /tmp/la-risata-site.zip
+          unzip -q /tmp/la-risata-site.zip -d /tmp/la-risata-site
+      - name: Copy website files
+        run: |
+          cp -a /tmp/la-risata-site/. .
+          rm -f .github/workflows/import-higgsfield-site.yml
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import current La Risata Comic Universe website'
+            git push
+          fi
