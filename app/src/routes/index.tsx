@@ -75,6 +75,20 @@ function Index() {
         </div>
       </section>
 
+      <section className="lr-film lr-film-second" aria-label="Video lookbook streetwear Comic Universe">
+        <div className="lr-film-head">
+          <p className="lr-kicker">LA RISATA® / STREET LOOKBOOK</p>
+          <h2>IL NOSTRO STILE<br/><span>IN STRADA.</span></h2>
+          <p>LA COLLEZIONE COMIC UNIVERSE PRENDE VITA.</p>
+        </div>
+        <div className="lr-film-frame">
+          <video controls playsInline preload="metadata" poster="/assets/brand/gallery/comic-universe-lookbook-poster.jpg" aria-label="Video lookbook streetwear Comic Universe by La Risata">
+            <source src="/assets/brand/gallery/comic-universe-lookbook-video.mp4" type="video/mp4" />
+            Il tuo browser non supporta la riproduzione video.
+          </video>
+        </div>
+      </section>
+
       <section className="lr-cta" id="contatti"><div className="lr-cta-symbol"><img src="/assets/brand/logo-original.png" alt="Logo originale La Risata® — Since 2011" /></div><p className="lr-kicker">IL NOSTRO UNIVERSO È APPENA INIZIATO</p><h2>RESTA<br/><span>IN ATTESA.</span></h2><p>Segui il prossimo capitolo: nuove collezioni, nuove storie, la stessa anima underground.</p><a href="https://www.instagram.com/larisatacomicuniverse/" target="_blank" rel="noreferrer" className="lr-instagram"><span className="lr-ig-mark">IG</span> SEGUI IL PROGETTO <ArrowUpRight size={16}/></a></section>
 
       <footer className="lr-footer"><a className="lr-brand lr-brand-logo" href="#top" aria-label="La Risata"><img src="/assets/brand/logo-original.png" alt="Logo originale La Risata — Since 2011" /></a><p>NATI DALLA STRADA.<br/>CRESCIUTI A PESCARA.</p><span>© LA RISATA 2026</span></footer>
